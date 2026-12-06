@@ -15,7 +15,7 @@ namespace PartyJoin
 
 		private static readonly Dictionary<string, ushort> Defaults = new Dictionary<string, ushort>
 		{
-			{ PartyJoinKey, 662 },
+			{ PartyJoinKey, 116 },
 		};
 
 		private static readonly object Sync = new object();
